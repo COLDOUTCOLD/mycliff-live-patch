@@ -1,8 +1,8 @@
 {
-  "patchVersion": "2.5.1-p2",
+  "patchVersion": "2.5.2-p1",
   "updatedAt": "2026-12-11",
-  "patchNotes": "v2.5.1 超级热补丁：内置精选高清图版、修复顶栏渊崖池排版、艺术爆点全量配图与精准发布时间雷达。",
-  "latestAppVersion": "2.5.1",
+  "patchNotes": "v2.5.2：修复新闻翻译 %20 乱码、支持渊崖池一键直推云端深度建档队列、设置页显示版本号与自检机器人。",
+  "latestAppVersion": "2.5.2",
   "latestIPADownloadURL": null,
   "lightCliffLayout": {
     "mastheadTitle": "✦ 光崖",
