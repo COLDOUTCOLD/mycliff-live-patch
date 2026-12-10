@@ -1,9 +1,9 @@
 {
-  "patchVersion": "2.5.4-p1",
+  "patchVersion": "2.5.5-p1",
   "updatedAt": "2026-12-11",
   "patchNotes": "v2.5.4：彻底修复光崖卡片无法点击进入杂志级详情、正式启用动态光崖锐评引擎、渊崖池新增实时进度环与云端进度条。",
-  "latestAppVersion": "2.5.4",
-  "latestIPADownloadURL": null,
+  "latestAppVersion": "2.5.5",
+  "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.5.5/MyCliff-v2.5.5-unsigned.ipa",
   "lightCliffLayout": {
     "mastheadTitle": "✦ 光崖",
     "mastheadSubtitle": "LIGHTCLIFF · LIVE RADAR",
