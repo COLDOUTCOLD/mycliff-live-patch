@@ -1,0 +1,52 @@
+{
+  "patchVersion": "2.5.1-p2",
+  "updatedAt": "2026-12-11",
+  "patchNotes": "v2.5.1 超级热补丁：内置精选高清图版、修复顶栏渊崖池排版、艺术爆点全量配图与精准发布时间雷达。",
+  "latestAppVersion": "2.5.1",
+  "latestIPADownloadURL": null,
+  "lightCliffLayout": {
+    "mastheadTitle": "✦ 光崖",
+    "mastheadSubtitle": "LIGHTCLIFF · LIVE RADAR",
+    "abyssButtonTitle": "✦ 丢入渊崖",
+    "abyssDoneTitle": "✓ 已入渊崖",
+    "cardImageHeight": 256,
+    "detailBottomBarInset": 14,
+    "showDNASummaryStrip": true,
+    "enableGlassOptics": true,
+    "minDNAScore": 58,
+    "autoTranslateToChinese": true
+  },
+  "rssFeeds": [
+    {
+      "name": "ARTnews",
+      "url": "https://www.artnews.com/feed/"
+    },
+    {
+      "name": "Aperture",
+      "url": "https://aperture.org/feed/"
+    },
+    {
+      "name": "Colossal",
+      "url": "https://www.thisiscolossal.com/feed/"
+    }
+  ],
+  "extraQuerySeeds": [
+    "portrait photography",
+    "woodcut",
+    "charcoal",
+    "monochrome",
+    "etching",
+    "lithograph"
+  ],
+  "imageHeaders": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+    "Accept": "image/webp,image/jpeg,image/png,*/*;q=0.8"
+  },
+  "urlReplacements": {},
+  "glossaryOverrides": {
+    "gelatin silver print": "明胶银盐印相",
+    "silver gelatin print": "明胶银盐印相",
+    "oil on canvas": "布面油画",
+    "bronze": "青铜雕塑"
+  }
+}
