@@ -1,8 +1,8 @@
 {
-  "patchVersion": "2.5.2-p1",
+  "patchVersion": "2.5.4-p1",
   "updatedAt": "2026-12-11",
-  "patchNotes": "v2.5.2：修复新闻翻译 %20 乱码、支持渊崖池一键直推云端深度建档队列、设置页显示版本号与自检机器人。",
-  "latestAppVersion": "2.5.2",
+  "patchNotes": "v2.5.4：彻底修复光崖卡片无法点击进入杂志级详情、正式启用动态光崖锐评引擎、渊崖池新增实时进度环与云端进度条。",
+  "latestAppVersion": "2.5.4",
   "latestIPADownloadURL": null,
   "lightCliffLayout": {
     "mastheadTitle": "✦ 光崖",
