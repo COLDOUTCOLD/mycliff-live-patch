@@ -1,9 +1,9 @@
 {
   "patchVersion": "2.7.0-p1",
-  "updatedAt": "2026-12-12T00:48:00Z",
+  "updatedAt": "2026-12-12T01:02:00Z",
   "patchNotes": "渊崖 v2.7.0 四大智能引擎上线：云端双向同步已生效（已永久移除 Reutlinger Studios，保留 25 位在馆艺术家 13,906 件作品），新入馆 451 件精选藏品已就绪。",
-  "latestAppVersion": "2.6.0",
-  "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.6.0/MyCliff-v2.6.0-unsigned.ipa",
+  "latestAppVersion": "2.7.0",
+  "latestIPADownloadURL": "https://drive.google.com/file/d/1ZC5XiIL44saRZymOLScGEcuYZqjpTU8P/view?usp=drivesdk",
   "lightCliffLayout": {
     "mastheadTitle": "✦ 光崖",
     "mastheadSubtitle": "LIGHTCLIFF · LIVE RADAR",
