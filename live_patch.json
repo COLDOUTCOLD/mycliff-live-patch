@@ -1,6 +1,6 @@
 {
-  "patchVersion": "2.5.6-p1",
-  "updatedAt": "2026-12-11",
+  "patchVersion": "2.5.6-p2",
+  "updatedAt": "2026-12-11T10:55:00Z",
   "patchNotes": "全线服务器连接拉满：16 并发连接与 Wi-Fi/5G 无缝切换、Cloudflare 边缘双路竞速热更新、3.5 秒全局轮询、深度建档达 100% 自动热更新入墙。",
   "latestAppVersion": "2.5.6",
   "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.5.6/MyCliff-v2.5.6-unsigned.ipa",
@@ -48,5 +48,6 @@
     "silver gelatin print": "明胶银盐印相",
     "oil on canvas": "布面油画",
     "bronze": "青铜雕塑"
-  }
+  },
+  "releaseNotes": "渊崖全量深掘入馆完成：新增 4,897 件博物馆高清无水印图版，馆藏总计 21 位艺术家 / 11,284 件作品。"
 }
