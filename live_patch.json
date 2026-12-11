@@ -1,7 +1,7 @@
 {
-  "patchVersion": "2.6.0-p1",
-  "updatedAt": "2026-12-11T12:00:00Z",
-  "patchNotes": "v2.6.0 典藏叙事引擎、单画胶片导轨与博物馆级真实尺度展墙上线，并彻底修复馆藏同步格式校验；全馆现藏 25 位艺术家 / 67 个作品集 / 11,632 件高清原作。",
+  "patchVersion": "2.6.0-p2",
+  "updatedAt": "2026-12-11",
+  "patchNotes": "v2.6.0-p2：雕塑建筑展厅重磅入馆杰夫·昆斯（Jeff Koons）8 大系列 580 件官方高清无水印作品，全馆总计 26 位艺术家 / 75 个作品集 / 12,212 件高清图版。",
   "latestAppVersion": "2.6.0",
   "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.6.0/MyCliff-v2.6.0-unsigned.ipa",
   "lightCliffLayout": {
@@ -50,5 +50,5 @@
     "bronze": "青铜雕塑"
   },
   "releaseNotes": "v2.6.0 典藏叙事引擎、单画胶片导轨与博物馆级真实尺度展墙上线，并彻底修复馆藏同步格式校验；全馆现藏 25 位艺术家 / 67 个作品集 / 11,632 件高清原作。",
-  "announcement": "已通过「以画溯人」自动建档入馆：理查德·阿维顿（99 件）、黛安·阿勃丝（85 件）与马克斯·贝克曼（102 件），馆藏总计 24 位艺术家 / 11,570 件高清作品。"
+  "announcement": "雕塑建筑展厅新增杰夫·昆斯（580 件），全馆现藏 26 位艺术家 / 12,212 件高清作品。"
 }
