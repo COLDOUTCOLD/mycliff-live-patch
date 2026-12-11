@@ -1,9 +1,9 @@
 {
-  "patchVersion": "2.5.7-p2",
-  "updatedAt": "2026-12-11T11:41:00Z",
-  "patchNotes": "工单 #2「以画溯人」建档完成：新增罗伊特林格照相馆（62 件）并核验理查德·阿维顿（99 件）、马克斯·贝克曼（102 件）在馆，全馆总计 25 位艺术家 / 11,632 件高清原作。",
-  "latestAppVersion": "2.5.7",
-  "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.5.7/MyCliff-v2.5.7-unsigned.ipa",
+  "patchVersion": "2.6.0-p1",
+  "updatedAt": "2026-12-11T12:00:00Z",
+  "patchNotes": "v2.6.0 典藏叙事引擎、单画胶片导轨与博物馆级真实尺度展墙上线，并彻底修复馆藏同步格式校验；全馆现藏 25 位艺术家 / 67 个作品集 / 11,632 件高清原作。",
+  "latestAppVersion": "2.6.0",
+  "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.6.0/MyCliff-v2.6.0-unsigned.ipa",
   "lightCliffLayout": {
     "mastheadTitle": "✦ 光崖",
     "mastheadSubtitle": "LIGHTCLIFF · LIVE RADAR",
@@ -49,6 +49,6 @@
     "oil on canvas": "布面油画",
     "bronze": "青铜雕塑"
   },
-  "releaseNotes": "工单 #2「以画溯人」建档完成：新增罗伊特林格照相馆（62 件）并核验理查德·阿维顿（99 件）、马克斯·贝克曼（102 件）在馆，全馆总计 25 位艺术家 / 11,632 件高清原作。",
+  "releaseNotes": "v2.6.0 典藏叙事引擎、单画胶片导轨与博物馆级真实尺度展墙上线，并彻底修复馆藏同步格式校验；全馆现藏 25 位艺术家 / 67 个作品集 / 11,632 件高清原作。",
   "announcement": "已通过「以画溯人」自动建档入馆：理查德·阿维顿（99 件）、黛安·阿勃丝（85 件）与马克斯·贝克曼（102 件），馆藏总计 24 位艺术家 / 11,570 件高清作品。"
 }
