@@ -1,7 +1,7 @@
 {
-  "patchVersion": "2.6.0-p7",
-  "updatedAt": "2026-12-11T16:08:00Z",
-  "patchNotes": "v2.6.0-p7：全馆 26 位艺术家真实肖像、v2.0 深度传记、32 件新增精选代表作导览与全库去重清洗已上线。",
+  "patchVersion": "2.6.0-p12",
+  "updatedAt": "2026-12-11T16:18:18Z",
+  "patchNotes": "从云端同步移除 Reutlinger Studios（保留 25 位在馆艺术家，共 13,906 件作品；本轮有效净新增 451 件）。",
   "latestAppVersion": "2.6.0",
   "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.6.0/MyCliff-v2.6.0-unsigned.ipa",
   "lightCliffLayout": {
@@ -51,6 +51,6 @@
   },
   "releaseNotes": "v2.6.0 典藏叙事引擎、单画胶片导轨与博物馆级真实尺度展墙上线，并彻底修复馆藏同步格式校验；全馆现藏 25 位艺术家 / 67 个作品集 / 11,632 件高清原作。",
   "announcement": "全馆 26 位艺术家已完成大复盘升级：真实肖像 100% 到位，v2.0 深度传记与代表作导览全覆盖。",
-  "version": "2.6.0-p11",
+  "version": "2.6.0-p12",
   "changelog": "v2.6.0-p11: 批量入库 649 件高清新作品（Reutlinger Studios +198、Richard Avedon +195、Max Beckmann +183、Otto Dix +51、Emil Nolde +14 等）。"
 }
