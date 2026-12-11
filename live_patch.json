@@ -1,7 +1,7 @@
 {
-  "patchVersion": "2.6.0-p5",
+  "patchVersion": "2.6.0-p6",
   "updatedAt": "2026-12-11",
-  "patchNotes": "v2.6.0-p5：杰夫·昆斯全量图床切至零限流高速直连、清洗全部非作品杂项与重复项，并修正所有史实、尺寸与媒介错误。",
+  "patchNotes": "v2.6.0-p6：修复热更新 works.enc 热点字段解码兼容性，同步杰夫·昆斯 1,541 件纯净馆藏。",
   "latestAppVersion": "2.6.0",
   "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.6.0/MyCliff-v2.6.0-unsigned.ipa",
   "lightCliffLayout": {
