@@ -1,7 +1,7 @@
 {
-  "patchVersion": "2.6.0-p3",
+  "patchVersion": "2.6.0-p4",
   "updatedAt": "2026-12-11",
-  "patchNotes": "v2.6.0-p3：杰夫·昆斯全媒介全集（雕塑/摄影/绘画/瓷器/版画/跨界项目）扩充至 1,631 件，全馆现藏 26 位艺术家 / 81 个作品集 / 13,263 件高清图版。",
+  "patchNotes": "v2.6.0-p4：依 v2.0 建档总纲重构杰夫·昆斯深度艺术批评档案、Top 8 精选代表作及 1,631 件双语规范题名。",
   "latestAppVersion": "2.6.0",
   "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.6.0/MyCliff-v2.6.0-unsigned.ipa",
   "lightCliffLayout": {
@@ -50,5 +50,5 @@
     "bronze": "青铜雕塑"
   },
   "releaseNotes": "v2.6.0 典藏叙事引擎、单画胶片导轨与博物馆级真实尺度展墙上线，并彻底修复馆藏同步格式校验；全馆现藏 25 位艺术家 / 67 个作品集 / 11,632 件高清原作。",
-  "announcement": "杰夫·昆斯全媒介全集已补全至 1,631 件，全馆现藏 13,263 件高清作品。"
+  "announcement": "杰夫·昆斯 v2.0 深度策展档案与 1,631 件双语馆藏题名已焕新上线。"
 }
