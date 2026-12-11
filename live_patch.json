@@ -1,6 +1,6 @@
 {
   "patchVersion": "2.6.0-p7",
-  "updatedAt": "2026-12-11T14:12:00Z",
+  "updatedAt": "2026-12-11T14:58:00Z",
   "patchNotes": "v2.6.0-p7：全馆 26 位艺术家真实肖像、v2.0 深度传记、32 件新增精选代表作导览与全库去重清洗已上线。",
   "latestAppVersion": "2.6.0",
   "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.6.0/MyCliff-v2.6.0-unsigned.ipa",
@@ -51,6 +51,6 @@
   },
   "releaseNotes": "v2.6.0 典藏叙事引擎、单画胶片导轨与博物馆级真实尺度展墙上线，并彻底修复馆藏同步格式校验；全馆现藏 25 位艺术家 / 67 个作品集 / 11,632 件高清原作。",
   "announcement": "全馆 26 位艺术家已完成大复盘升级：真实肖像 100% 到位，v2.0 深度传记与代表作导览全覆盖。",
-  "version": "2.6.0-p8",
-  "changelog": "v2.6.0-p8: 为全部 26 位艺术家写入权威传世全集作品基数，馆藏完成度改为真实收录占比（已收录 / 传世全集）。"
+  "version": "2.6.0-p9",
+  "changelog": "v2.6.0-p9: 第一波采集入库理查德·阿维顿 222 件高清新作品（《美国西部》全展 124 件补齐、巴黎高定与晚期肖像）。"
 }
