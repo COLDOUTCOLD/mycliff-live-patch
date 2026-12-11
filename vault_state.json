@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-11T16:27:41Z",
+  "deviceOrigin": "cloud-init",
+  "permanentlyDeletedArtistIDs": [
+    "reutlinger-studios"
+  ],
+  "hiddenArtistIDs": [],
+  "permanentlyDeletedWorkIDs": [],
+  "starredWorkIDs": [],
+  "artistWeights": {},
+  "customAvatars": {},
+  "customArtistOrder": {},
+  "artistSortModes": {}
+}
