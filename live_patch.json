@@ -1,7 +1,7 @@
 {
-  "patchVersion": "2.6.0-p4",
+  "patchVersion": "2.6.0-p5",
   "updatedAt": "2026-12-11",
-  "patchNotes": "v2.6.0-p4：依 v2.0 建档总纲重构杰夫·昆斯深度艺术批评档案、Top 8 精选代表作及 1,631 件双语规范题名。",
+  "patchNotes": "v2.6.0-p5：杰夫·昆斯全量图床切至零限流高速直连、清洗全部非作品杂项与重复项，并修正所有史实、尺寸与媒介错误。",
   "latestAppVersion": "2.6.0",
   "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.6.0/MyCliff-v2.6.0-unsigned.ipa",
   "lightCliffLayout": {
@@ -50,5 +50,5 @@
     "bronze": "青铜雕塑"
   },
   "releaseNotes": "v2.6.0 典藏叙事引擎、单画胶片导轨与博物馆级真实尺度展墙上线，并彻底修复馆藏同步格式校验；全馆现藏 25 位艺术家 / 67 个作品集 / 11,632 件高清原作。",
-  "announcement": "杰夫·昆斯 v2.0 深度策展档案与 1,631 件双语馆藏题名已焕新上线。"
+  "announcement": "杰夫·昆斯馆藏已完成三方深度审计重构：图床稳定性 100%，史实与双语题名全面校准。"
 }
