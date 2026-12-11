@@ -1,7 +1,7 @@
 {
-  "patchVersion": "2.6.0-p12",
-  "updatedAt": "2026-12-11T16:18:18Z",
-  "patchNotes": "从云端同步移除 Reutlinger Studios（保留 25 位在馆艺术家，共 13,906 件作品；本轮有效净新增 451 件）。",
+  "patchVersion": "2.7.0-p1",
+  "updatedAt": "2026-12-12T00:48:00Z",
+  "patchNotes": "渊崖 v2.7.0 四大智能引擎上线：云端双向同步已生效（已永久移除 Reutlinger Studios，保留 25 位在馆艺术家 13,906 件作品），新入馆 451 件精选藏品已就绪。",
   "latestAppVersion": "2.6.0",
   "latestIPADownloadURL": "https://github.com/COLDOUTCOLD/mycliff-live-patch/releases/download/v2.6.0/MyCliff-v2.6.0-unsigned.ipa",
   "lightCliffLayout": {
@@ -52,5 +52,24 @@
   "releaseNotes": "v2.6.0 典藏叙事引擎、单画胶片导轨与博物馆级真实尺度展墙上线，并彻底修复馆藏同步格式校验；全馆现藏 25 位艺术家 / 67 个作品集 / 11,632 件高清原作。",
   "announcement": "全馆 26 位艺术家已完成大复盘升级：真实肖像 100% 到位，v2.0 深度传记与代表作导览全覆盖。",
   "version": "2.6.0-p12",
-  "changelog": "v2.6.0-p11: 批量入库 649 件高清新作品（Reutlinger Studios +198、Richard Avedon +195、Max Beckmann +183、Otto Dix +51、Emil Nolde +14 等）。"
+  "changelog": "v2.6.0-p11: 批量入库 649 件高清新作品（Reutlinger Studios +198、Richard Avedon +195、Max Beckmann +183、Otto Dix +51、Emil Nolde +14 等）。",
+  "recentArrival": {
+    "batchId": "2026-12-12-w12",
+    "addedCount": 451,
+    "summary": "云端自生长引擎本轮净入馆 451 件高清藏品（含理查德·阿维顿、黛安·阿勃丝、罗杰·巴伦等在馆大师），并已同步清除 Reutlinger Studios。",
+    "sampleWorkIds": [
+      "ra_w3_0194",
+      "ra_w3_0195",
+      "bulk_w1_0450",
+      "bulk_w1_0451",
+      "w41_roger_737cd9fc8f",
+      "w41_roger_0dc7f8554c",
+      "w40_joel_b98f7fcb01",
+      "w40_joel_23c5cbafe4",
+      "w41_antoine_d98080ded5",
+      "w41_antoine_8ed09b2d6f",
+      "w41_boris_e011b79e70",
+      "w41_boris_5097e6a053"
+    ]
+  }
 }
