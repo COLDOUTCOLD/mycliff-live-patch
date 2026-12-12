@@ -19,7 +19,7 @@
   },
   "deviceOrigin" : "ios-mycliff",
   "hiddenArtistIDs" : [
-
+    "august-sander"
   ],
   "permanentlyDeletedArtistIDs" : [
     "albert-speer",
@@ -35,5 +35,5 @@
   "starredWorkIDs" : [
 
   ],
-  "updatedAt" : "2026-12-12T01:15:09Z"
+  "updatedAt" : "2026-12-12T01:15:26Z"
 }
