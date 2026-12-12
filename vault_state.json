@@ -14,12 +14,13 @@
   },
   "deviceOrigin" : "ios-mycliff",
   "hiddenArtistIDs" : [
-    "albert-speer",
-    "arno-breker",
-    "john-heartfield"
+
   ],
   "permanentlyDeletedArtistIDs" : [
+    "albert-speer",
+    "arno-breker",
     "diane-arbus",
+    "john-heartfield",
     "reutlinger-studios"
   ],
   "permanentlyDeletedWorkIDs" : [
@@ -29,5 +30,5 @@
   "starredWorkIDs" : [
 
   ],
-  "updatedAt" : "2026-12-12T01:07:11Z"
+  "updatedAt" : "2026-12-12T01:07:19Z"
 }
