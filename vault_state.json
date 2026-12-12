@@ -3,7 +3,6 @@
 
   },
   "artistWeights" : {
-    "emil-nolde" : 4,
     "francis-bacon" : 3,
     "joel-peter-witkin" : 1
   },
@@ -20,13 +19,14 @@
   },
   "deviceOrigin" : "ios-mycliff",
   "hiddenArtistIDs" : [
-    "emil-nolde"
+
   ],
   "permanentlyDeletedArtistIDs" : [
     "albert-speer",
     "arno-breker",
     "august-sander",
     "diane-arbus",
+    "emil-nolde",
     "john-heartfield",
     "reutlinger-studios"
   ],
@@ -37,5 +37,5 @@
   "starredWorkIDs" : [
 
   ],
-  "updatedAt" : "2026-12-12T01:17:07Z"
+  "updatedAt" : "2026-12-12T01:17:34Z"
 }
