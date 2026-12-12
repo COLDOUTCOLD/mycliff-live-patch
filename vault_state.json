@@ -19,11 +19,12 @@
   },
   "deviceOrigin" : "ios-mycliff",
   "hiddenArtistIDs" : [
-    "august-sander"
+
   ],
   "permanentlyDeletedArtistIDs" : [
     "albert-speer",
     "arno-breker",
+    "august-sander",
     "diane-arbus",
     "john-heartfield",
     "reutlinger-studios"
@@ -35,5 +36,5 @@
   "starredWorkIDs" : [
 
   ],
-  "updatedAt" : "2026-12-12T01:15:26Z"
+  "updatedAt" : "2026-12-12T01:15:38Z"
 }
