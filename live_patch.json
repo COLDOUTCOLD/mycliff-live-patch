@@ -1,6 +1,6 @@
 {
-  "patchVersion": "2.8.0-p1",
-  "updatedAt": "2026-12-12T02:58:02Z",
+  "patchVersion": "2.8.0-p2",
+  "updatedAt": "2026-12-12T03:45:59Z",
   "patchNotes": "MyCliff v2.8.0：全新第 1 层级「◈ AI 中枢」全局枢纽 + 端到端加密对话云同步 + 5 大新原生工具（即时微展览/光崖口味调校/私有批注/直达路由/云端管线）+ 第 2 层级「云端进度与同步」单一时间轴。",
   "latestAppVersion": "2.8.0",
   "latestIPADownloadURL": "https://drive.google.com/file/d/1w4-MeF8AUz3ipu2a715JwZRRoGQSHYN-/view?usp=drivesdk",
@@ -50,19 +50,19 @@
     "bronze": "青铜雕塑"
   },
   "releaseNotes": "v2.6.0 典藏叙事引擎、单画胶片导轨与博物馆级真实尺度展墙上线，并彻底修复馆藏同步格式校验；全馆现藏 25 位艺术家 / 67 个作品集 / 11,632 件高清原作。",
-  "announcement": "全馆 26 位艺术家已完成大复盘升级：真实肖像 100% 到位，v2.0 深度传记与代表作导览全覆盖。",
+  "announcement": "理查德·阿维顿新增 1 件高清馆藏，全馆已达 11,126 件。",
   "version": "2.6.0-p12",
   "changelog": "v2.6.0-p11: 批量入库 649 件高清新作品（Reutlinger Studios +198、Richard Avedon +195、Max Beckmann +183、Otto Dix +51、Emil Nolde +14 等）。",
   "recentArrival": {
-    "batchId": "witkin-issue3-20261212",
+    "batchId": "issue4-avedon-2026-12-12",
     "date": "2026-12-12",
     "addedCount": 1,
-    "summary": "乔尔-彼得·威特金新增《自画像（仿虚空派肖像），新墨西哥》(1995)，全馆 19 位艺术家 / 11,125 件作品已核验对齐",
+    "summary": "理查德·阿维顿深度补图：新增 1 件高清影像作品",
     "artistIds": [
-      "joel-peter-witkin"
+      "richard-avedon"
     ],
     "sampleWorkIds": [
-      "jpw_wm_166439632"
+      "w58_ra_001_7ecd60"
     ]
   }
 }
