@@ -1,8 +1,8 @@
 {
-  "patchVersion": "2.7.2-p1",
-  "updatedAt": "2026-12-12T02:47:08Z",
-  "patchNotes": "已完成 #3 乔尔-彼得·威特金馆藏补图（新增 10 件博物馆高清银盐原作），威特金现存 727 件，全馆 19 位艺术家 / 11134 件作品。",
-  "latestAppVersion": "2.7.2",
+  "patchVersion": "2.8.0-p1",
+  "updatedAt": "2026-12-12T02:58:02Z",
+  "patchNotes": "MyCliff v2.8.0：全新第 1 层级「◈ AI 中枢」全局枢纽 + 端到端加密对话云同步 + 5 大新原生工具（即时微展览/光崖口味调校/私有批注/直达路由/云端管线）+ 第 2 层级「云端进度与同步」单一时间轴。",
+  "latestAppVersion": "2.8.0",
   "latestIPADownloadURL": "https://drive.google.com/file/d/1w4-MeF8AUz3ipu2a715JwZRRoGQSHYN-/view?usp=drivesdk",
   "lightCliffLayout": {
     "mastheadTitle": "✦ 光崖",
@@ -54,24 +54,15 @@
   "version": "2.6.0-p12",
   "changelog": "v2.6.0-p11: 批量入库 649 件高清新作品（Reutlinger Studios +198、Richard Avedon +195、Max Beckmann +183、Otto Dix +51、Emil Nolde +14 等）。",
   "recentArrival": {
-    "batchId": "witkin-issue3-1797043628",
-    "title": "乔尔-彼得·威特金 · 新增 10 件馆藏",
-    "summary": "多馆权威档案高清无水印银盐原作已入库",
-    "addedCount": 10,
-    "artistId": "joel-peter-witkin",
-    "artistName": "乔尔-彼得·威特金",
-    "workIds": [
-      "jpw_wm_98079862",
-      "jpw_wm_158959710",
-      "jpw_wm_158665523",
-      "jpw_wm_158946951",
-      "jpw_wm_9592564",
-      "jpw_wm_80356450",
-      "jpw_wm_90530188",
-      "jpw_wm_158724537",
-      "jpw_wm_130036236",
-      "jpw_wm_92608588"
+    "batchId": "witkin-issue3-20261212",
+    "date": "2026-12-12",
+    "addedCount": 1,
+    "summary": "乔尔-彼得·威特金新增《自画像（仿虚空派肖像），新墨西哥》(1995)，全馆 19 位艺术家 / 11,125 件作品已核验对齐",
+    "artistIds": [
+      "joel-peter-witkin"
     ],
-    "arrivedAt": "2026-12-12T02:47:08Z"
+    "sampleWorkIds": [
+      "jpw_wm_166439632"
+    ]
   }
 }
