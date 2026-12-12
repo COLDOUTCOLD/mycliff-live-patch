@@ -3,7 +3,7 @@
 
   },
   "artistWeights" : {
-    "emil-nolde" : 3,
+    "emil-nolde" : 4,
     "francis-bacon" : 3,
     "joel-peter-witkin" : 1
   },
@@ -20,7 +20,7 @@
   },
   "deviceOrigin" : "ios-mycliff",
   "hiddenArtistIDs" : [
-
+    "emil-nolde"
   ],
   "permanentlyDeletedArtistIDs" : [
     "albert-speer",
@@ -37,5 +37,5 @@
   "starredWorkIDs" : [
 
   ],
-  "updatedAt" : "2026-12-12T01:16:43Z"
+  "updatedAt" : "2026-12-12T01:17:07Z"
 }
