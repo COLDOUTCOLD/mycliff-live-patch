@@ -14,7 +14,8 @@
     "antoine-dagata" : "v_63688183\/images\/thumbs\/ada_021.jpg",
     "boris-mikhailov" : "v_63688183\/images\/thumbs\/v23_bm_0036.jpg",
     "hans-bellmer" : "v_63688183\/images\/thumbs\/v26_hb_0031.jpg",
-    "joel-peter-witkin" : "v_63688183\/images\/portraits\/jpw_p4.jpg"
+    "joel-peter-witkin" : "v_63688183\/images\/portraits\/jpw_p4.jpg",
+    "leni-riefenstahl" : "v_63688183\/images\/thumbs\/v25_lr_017.jpg"
   },
   "deviceOrigin" : "ios-mycliff",
   "hiddenArtistIDs" : [
@@ -34,5 +35,5 @@
   "starredWorkIDs" : [
 
   ],
-  "updatedAt" : "2026-12-12T01:15:03Z"
+  "updatedAt" : "2026-12-12T01:15:09Z"
 }
