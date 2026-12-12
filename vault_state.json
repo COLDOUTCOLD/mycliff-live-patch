@@ -3,7 +3,7 @@
 
   },
   "artistWeights" : {
-    "francis-bacon" : 1
+    "francis-bacon" : 2
   },
   "customArtistOrder" : {
 
@@ -25,5 +25,5 @@
   "starredWorkIDs" : [
 
   ],
-  "updatedAt" : "2026-12-12T00:45:45Z"
+  "updatedAt" : "2026-12-12T00:46:52Z"
 }
