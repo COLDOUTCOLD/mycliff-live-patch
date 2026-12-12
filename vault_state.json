@@ -6,7 +6,8 @@
     "francis-bacon" : 3,
     "joel-peter-witkin" : 22,
     "max-beckmann" : 12,
-    "richard-avedon" : 1
+    "richard-avedon" : 1,
+    "roger-ballen" : 2
   },
   "customArtistOrder" : {
 
@@ -39,5 +40,5 @@
   "starredWorkIDs" : [
     "jpw-1982-le-baiser"
   ],
-  "updatedAt" : "2026-12-12T03:40:17Z"
+  "updatedAt" : "2026-12-12T03:41:17Z"
 }
