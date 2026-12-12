@@ -1,15 +1,29 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-11T16:27:41Z",
-  "deviceOrigin": "cloud-init",
-  "permanentlyDeletedArtistIDs": [
+  "artistSortModes" : {
+
+  },
+  "artistWeights" : {
+    "francis-bacon" : 1
+  },
+  "customArtistOrder" : {
+
+  },
+  "customAvatars" : {
+
+  },
+  "deviceOrigin" : "ios-mycliff",
+  "hiddenArtistIDs" : [
+
+  ],
+  "permanentlyDeletedArtistIDs" : [
     "reutlinger-studios"
   ],
-  "hiddenArtistIDs": [],
-  "permanentlyDeletedWorkIDs": [],
-  "starredWorkIDs": [],
-  "artistWeights": {},
-  "customAvatars": {},
-  "customArtistOrder": {},
-  "artistSortModes": {}
+  "permanentlyDeletedWorkIDs" : [
+
+  ],
+  "schemaVersion" : 1,
+  "starredWorkIDs" : [
+
+  ],
+  "updatedAt" : "2026-12-12T00:45:45Z"
 }
