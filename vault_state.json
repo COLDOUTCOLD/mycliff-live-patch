@@ -14,7 +14,7 @@
   },
   "deviceOrigin" : "ios-mycliff",
   "hiddenArtistIDs" : [
-
+    "diane-arbus"
   ],
   "permanentlyDeletedArtistIDs" : [
     "reutlinger-studios"
@@ -26,5 +26,5 @@
   "starredWorkIDs" : [
 
   ],
-  "updatedAt" : "2026-12-12T00:57:38Z"
+  "updatedAt" : "2026-12-12T01:06:10Z"
 }
