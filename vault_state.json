@@ -4,7 +4,7 @@
   },
   "artistWeights" : {
     "francis-bacon" : 3,
-    "joel-peter-witkin" : 2
+    "joel-peter-witkin" : 5
   },
   "customArtistOrder" : {
 
@@ -35,7 +35,7 @@
   ],
   "schemaVersion" : 1,
   "starredWorkIDs" : [
-
+    "jpw-1982-le-baiser"
   ],
-  "updatedAt" : "2026-12-12T01:26:38Z"
+  "updatedAt" : "2026-12-12T01:26:42Z"
 }
