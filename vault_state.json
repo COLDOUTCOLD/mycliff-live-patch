@@ -3,7 +3,8 @@
 
   },
   "artistWeights" : {
-    "francis-bacon" : 3
+    "francis-bacon" : 3,
+    "joel-peter-witkin" : 1
   },
   "customArtistOrder" : {
 
@@ -25,5 +26,5 @@
   "starredWorkIDs" : [
 
   ],
-  "updatedAt" : "2026-12-12T00:47:30Z"
+  "updatedAt" : "2026-12-12T00:52:15Z"
 }
