@@ -4,7 +4,7 @@
   },
   "artistWeights" : {
     "francis-bacon" : 3,
-    "joel-peter-witkin" : 22,
+    "joel-peter-witkin" : 23,
     "max-beckmann" : 12,
     "richard-avedon" : 1,
     "roger-ballen" : 13
@@ -40,5 +40,5 @@
   "starredWorkIDs" : [
     "jpw-1982-le-baiser"
   ],
-  "updatedAt" : "2026-12-12T03:42:43Z"
+  "updatedAt" : "2026-12-12T03:43:03Z"
 }
